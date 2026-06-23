@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deanooooooooo.github.io/estradas-lawn-care-premium-site/sitemap.xml
